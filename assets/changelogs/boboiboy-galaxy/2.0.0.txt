@@ -1,0 +1,23 @@
+=== Added ===
+Characters
+• BoBoiBoy Sopan
+
+Skills
+• BoBoiBoy Thorn – Thorn Whip
+
+System
+• Energy Bar Interface
+
+=== Changed ===
+Skills
+• BoBoiBoy Earth – Earth Wall (rework)
+
+Systems
+• Optimized flight method with better control.
+
+Animations
+• Supra Rings appearance animation.
+
+=== Fixed ===
+
+=== Removed ===
