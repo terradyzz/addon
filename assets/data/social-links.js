@@ -1,6 +1,8 @@
-// Add your public profile URLs below. The website identifies each platform from its URL.
-// Leave a URL empty to keep that icon hidden.
+// Isi URL profil publik Anda. Domain YouTube dan Instagram dikenali otomatis.
+// Untuk platform lain, tambahkan properti `icon` dengan slug Simple Icons.
+// Contoh: { url: "https://discord.com/...", label: "Discord", icon: "discord", color: "5865F2" }
+// Properti `color` opsional; gunakan kode warna HEX tanpa tanda #.
 export default [
-  { url: "https://youtube.com/@terradyzz?si=0c4H5yTtzcceTosY", label: "YouTube" },
-  { url: "https://www.instagram.com/terradyzz?dmpr=NzE4MWg5enRtaHNi", label: "Instagram" }
+  { url: "", label: "YouTube" },
+  { url: "", label: "Instagram" }
 ];
