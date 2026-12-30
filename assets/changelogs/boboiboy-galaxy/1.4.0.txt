@@ -1,0 +1,22 @@
+=== Added ===
+Characters
+• BoBoiBoy FrostFire
+• BoBoiBoy Glacier
+• BoBoiBoy Supra
+System
+• Energy System for all powers
+Skills
+• Boboiboy Lightning – Lightning Slash
+• Boboiboy Thunderstorm – Thunder Slash
+• Boboiboy Quake – Quake Punch
+• Boboiboy Blaze – Flaming Punch (basic)
+• Boboiboy Blaze – Fire Chakram Slash
+• Boboiboy Blaze – Blazing Fire Stomp
+• Fang – Shadow Tiger Fusion
+• Fang – Shadow Dragon Fusion
+=== Fixed ===
+System
+• Language translation
+Skills
+• Yaya – Gravity Punch
+• Yaya – Gravity Dash

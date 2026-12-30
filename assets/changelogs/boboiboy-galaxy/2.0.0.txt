@@ -1,23 +1,76 @@
 === Added ===
-Characters
-• BoBoiBoy Sopan
-
 Skills
-• BoBoiBoy Thorn – Thorn Whip
-
+• BoBoiBoy Water – Basic Attack
+• BoBoiBoy Water – Water Slap
+• BoBoiBoy Leaf – Leaf Blade basic attack
+• BoBoiBoy Leaf – Vine Whip/Creeping Vine
+• BoBoiBoy Thorn – Thorn Whip/Creeping Thorn
+• BoBoiBoy Sori – Sori Root
+• Gopal – Glass Transformation
+• Gopal – Metal Transformation
+• Gopal – Gum Transformation
 System
+• Initiation of energy when first entering the world
 • Energy Bar Interface
-
+• Block destruction from BoBoiBoy's light skill
 === Changed ===
 Skills
-• BoBoiBoy Earth – Earth Wall (rework)
-
+• BoBoiBoy Cyclone – Cyclone Drill (reworked)
+   - Now activates on melee attack instead of using the Use Skill item
+   - Now fires wind projectiles forward that disappear after a few seconds
+   - Wind vortex models now appear on both hands
+   - Now uses alternating two-handed punching animations, similar to basic attacks
+• BoBoiBoy Earth – Earth Wall (reworked)
+   - Now the wall is made with blocks
+• BoBoiBoy Quake – Earth Barrier (reworked)
+   - Now the barrier is made with blocks
+• BoBoiBoy Blaze – Fire Chakrams (reworked)
+   - Updated attack animations
+   - Both chakrams are thrown at once
+   - Chakrams will return after bouncing or the distance is too far
+   - Chakram Dash skill distance reduced
+• BoBoiBoy Leaf – Leaf Shuriken (reworked)
+   - Now three shuriken are thrown at once
+• BoBoiBoy Tempest – Tempest Axe Slash
+• BoBoiBoy Tempest – Vortex Spiral (reworked)
+   - Now the skill can glide into the air
+• BoBoiBoy Nova – Nova Chakram (reworked)
+   - Now chakrams can target and bounce
+   - Chakram will return after bouncing or the distance is too fars
+• BoBoiBoy Blizzard – Blizzooka (reworked)
+   - Now bullets can physically split and can target multiple targets
+• BoBoiBoy Rumble – Mecha Rumble (reworked)
+   - Attacks are performed by right-clicking an item
+   - Attacks only affect targets the player can see.
+   - Can fly in the air
+   - Rumble Rocket Punch can target
 Systems
-• Optimized flight method with better control.
-
+• Skills that can extinguish fire are optimized against entities
+• Optimized flight method with better control
+• Element Watch & Molecule Watch skill changes can be accessed from the player's hotbar slot
 Animations
-• Supra Rings appearance animation.
-
+• Supra Rings appearance animation
+• Element fusion transformation animations
 === Fixed ===
-
-=== Removed ===
+Skills
+• BoBoiBoy Wind – Whirling Wind
+   - prevent target capture errors
+• BoBoiBoy Water – Wave Surf
+   - it now moves better on the water
+• BoBoiBoy Ice – Ice Bow
+   - Frozen Arrow launch adjusted
+• BoBoiBoy Nova – Nova Chakrams
+   - when the chakram is held in flight it no longer appears separate from the hand
+• BoBoiBoy FrostFire – Frostfire Bow
+   - Frostfire Arrow launch adjusted
+   - Shooting animation
+• BoBoiBoy Supra – Super Supra Blast
+• Gopal – Molecule Transformation (rework)
+   - Repair of molecular blocks that do not return to their original blocks
+   - Glitch texture on elemental debris block
+System
+• Energy system
+• Energy cheat inconsistency
+• Elemental Ring orientation
+• First Person vanilla attack animation
+• BoBoiBoy's hat orientation bug after using wind elements

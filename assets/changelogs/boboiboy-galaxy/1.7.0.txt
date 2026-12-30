@@ -1,0 +1,6 @@
+=== Added ===
+Characters
+• BoBoiBoy Rumble
+=== Changed ===
+System
+• Energy System

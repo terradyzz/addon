@@ -1,0 +1,8 @@
+=== Added ===
+Core Item
+• Element Watch
+Base & Elemental Forms
+• BoBoiBoy (Default Form)
+• BoBoiBoy Lightning
+• BoBoiBoy Wind
+• BoBoiBoy Earth

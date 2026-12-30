@@ -1,0 +1,21 @@
+=== Notes ===
+• Clarified version numbering from previous release
+=== Added ===
+Items
+• Cocoa Can
+• Power Spheres Charger
+Characters
+• BoBoiBoy Fire
+• BoBoiBoy Water
+• BoBoiBoy Leaf
+• BoBoiBoy Light
+Entity
+• Ochobot
+=== Changed ===
+Character Models
+• BoBoiBoy Earth
+=== Fixed ===
+• Time Gate effect buildup speed issue
+=== Removed ===
+• Crafting recipes for all Power Watches
+• 3D model from Element Watch item

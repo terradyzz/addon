@@ -1,0 +1,34 @@
+=== Added ===
+Skills
+• BoBoiBoy Thunderstorm – Thunder Strike
+• BoBoiBoy Quake – Quake Jump Slam
+• BoBoiBoy Blaze – Flame Shot
+• BoBoiBoy FrostFire – Blazing Crescent
+• BoBoiBoy FrostFire – Freezing Crescent
+System
+• Energy charging speed level
+• Grouping items in the Creative Mode inventory
+• Dynamic lighting effects of some elements
+• Item properties swap method with double sneak
+=== Changed ===
+Characters
+• BoBoiBoy Rumble – Rework
+   - Now some of the energy will only be reduced when it hits the target
+   - Now some attacks have a lightning effect
+• BoBoiBoy Tempest – Rework
+   - Now the Tempest Axe's third attack spins instead of hitting the ground
+Animations
+• BoBoiBoy Thunderstorm
+• BoBoiBoy Quake
+• BoBoiBoy Blaze
+=== Fixed ===
+Skills
+• BoBoiBoy Quake – Earth Jump
+• BoBoiBoy Ice – Ice Clone (arrow)
+• BoBoiBoy Nova – Nova Wheel
+• Fang – Shadow Speed
+Blocks
+• All Molecular Material block shading
+System
+• Now using Yaya's and Gopal's skill doesn't reset skill selection
+• Now Minecraft tools can work on Molecular Material blocks

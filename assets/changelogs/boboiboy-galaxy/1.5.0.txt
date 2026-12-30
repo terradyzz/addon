@@ -1,0 +1,15 @@
+=== Added ===
+Items
+• Oakuat Seed
+Characters
+• BoBoiBoy Sori
+Entities
+• DataBot
+• PlanterBot
+=== Changed ===
+Character Models
+• BoBoiBoy Blaze
+• BoBoiBoy Ice
+=== Fixed ===
+Systems
+• Language translation

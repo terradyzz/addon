@@ -1,0 +1,56 @@
+=== Added ===
+Characters
+• BoBoiBoy Sopan
+• BoBoiBoy Nova
+• BoBoiBoy Blizzard
+Skills
+• BoBoiBoy Quake – Quake Slam
+• BoBoiBoy Rumble – Earthshaking Rumble Punch (overload)
+• BoBoiBoy Rumble – Rumble Hammer Slam (overload)
+• BoBoiBoy Tempest – Tempest Vortex
+• Fang – Shadow Dragon fly ability
+• Gopal – Normal transformation
+• Ying – Speed kick
+System
+• Property Items recovery
+=== Changed ===
+Characters
+• BoBoiBoy Blaze – Rework
+   - Blaze skill switching reduced from 4 modes to 3 modes.
+   - Fire Punch and Fire Chakrams now use 3 attack animations.
+   - Improved melee movement momentum during attacks.
+   - Fire Stomp now activates faster with automatic downward acceleration.
+   - Flame Breath is now activated in Fire Punch + sneak.
+   - Flaming Punch is no longer accessible while sneaking.
+• BoBoiBoy Tempest – Rework
+   - Tempest skill switching can be done while flying by jumping.
+   - Tempest Axe Slam now has more effect.
+   - Tempest Wind Blast & Tempest Slash now explode on impact.
+   - Butterfly Transformation has more effects.
+Character Models
+• Fang
+• Gopal
+• Yaya
+• Ying
+Entities
+• Improved all clones of elements
+• Improved all Shadow Creatures
+• Improved Ochobot
+Skills
+• BoBoiBoy Thunderstorm – Thunder Slash
+• BoBoiBoy Quake – Improved Earth Golem
+• Yaya – Gravity Punch reworked
+Animations
+• BoBoiBoy Lightning
+• BoBoiBoy Tempest
+Systems
+• Energy System
+• Language
+=== Fixed ===
+Animations
+• BoBoiBoy Supra
+System
+• Energy System
+=== Removed ===
+Entity
+• DataBot

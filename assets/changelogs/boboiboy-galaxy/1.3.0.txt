@@ -1,0 +1,19 @@
+=== Added ===
+Characters
+• BoBoiBoy Thunderstorm
+• BoBoiBoy Cyclone
+• BoBoiBoy Quake
+• BoBoiBoy Blaze
+• BoBoiBoy Ice
+• BoBoiBoy Thorn
+• BoBoiBoy Solar
+=== Changed ===
+Character Models
+• BoBoiBoy Water
+• BoBoiBoy Light
+=== Fixed ===
+Characters
+• BoBoiBoy Light movement issue
+=== Removed ===
+Items
+• All Spawn Eggs for BoBoiBoy elemental forms
