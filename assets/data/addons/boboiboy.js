@@ -4,7 +4,7 @@ export default [
     name: "BoBoiBoy Galaxy",
     category: ["Characters", "Abilities & Skills"],
     tags: ["Elemental", "Combat"],
-    status: "In Development",
+    status: "Coming Soon",
     cover: "assets/images/addons/boboiboy-galaxy.png",
     description: {
       en: "An unofficial fan-made Minecraft Bedrock add-on inspired by BoBoiBoy Galaxy.",
@@ -15,10 +15,7 @@ export default [
         version: "2.0.0",
         date: "31/12/2026",
         changelog: "assets/changelogs/boboiboy-galaxy/2.0.0.txt",
-        downloads: [
-          ["Behavior Pack", "BP", "1.21.90+", "SafelinkU", "https://sfl.gl/N4my99vW"],
-          ["Resource Pack", "RP", "1.17+", "SafelinkU", "https://sfl.gl/nHmz5Kp"]
-        ]
+        
       },
       {
         version: "1.9.0",
