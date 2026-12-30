@@ -14,8 +14,8 @@ export default [
       {
         version: "2.0.0",
         date: "31/12/2026",
-        changelog: "assets/changelogs/boboiboy-galaxy/2.0.0.txt"
-        
+        changelog: "assets/changelogs/boboiboy-galaxy/2.0.0.txt",
+        downloads: []
       },
       {
         version: "1.9.0",
