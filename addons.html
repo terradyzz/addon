@@ -1,5 +1,67 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f"><title>Add-ons — Terra Dyzz</title><link rel="icon" type="image/png" href="assets/terra-dyzz-logo.png"><link rel="stylesheet" href="assets/style.css"><script type="module" src="assets/site.js"></script></head>
-<body><header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="assets/terra-dyzz-logo.png" alt="Terra Dyzz logo"><span>TERRA DYZZ</span></a><nav class="nav"><a href="index.html" data-en="Home" data-id="Beranda">Home</a><a class="active" href="addons.html" data-en="Add-ons" data-id="Add-on">Add-ons</a><a href="updates.html" data-en="News" data-id="Berita">News</a><a href="about.html" data-en="About" data-id="Tentang">About</a></nav><button class="lang-button" id="language-toggle" type="button">ID</button></header>
-<main class="page-main"><p class="eyebrow" data-en="PROJECT LIBRARY" data-id="PERPUSTAKAAN PROYEK">PROJECT LIBRARY</p><h1 class="page-title" data-en="Add-ons" data-id="Add-on">Add-ons</h1><p class="page-intro" data-en="Browse projects created for Minecraft Bedrock Edition." data-id="Jelajahi proyek yang dibuat untuk Minecraft Bedrock Edition.">Browse projects created for Minecraft Bedrock Edition.</p><div class="addon-grid" id="addon-grid"><p class="empty-state">Loading add-ons…</p></div></main>
-<footer class="site-footer"><a class="brand small" href="index.html"><img class="brand-logo" src="assets/terra-dyzz-logo.png" alt="Terra Dyzz logo"><span>TERRA DYZZ</span></a><span>© <span id="year"></span> Terra Dyzz</span><span data-en="Made for Minecraft Bedrock projects." data-id="Dibuat untuk proyek Minecraft Bedrock.">Made for Minecraft Bedrock projects.</span></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>Add-ons — Terra Dyzz</title>
+  <link rel="icon" type="image/png" href="assets/terra-dyzz-logo.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/site.js"></script>
+</head>
+<body data-page="addons">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Terra Dyzz home"><img class="brand-logo" src="assets/terra-dyzz-logo.png" alt="Terra Dyzz logo"><span>TERRA DYZZ</span></a>
+    <nav class="nav" id="site-navigation" aria-label="Main navigation"></nav>
+    <button class="lang-button" id="language-toggle" type="button" aria-label="Switch language">ID</button>
+  </header>
+  <main class="page-main">
+    <p class="eyebrow" data-en="PROJECT LIBRARY" data-id="PERPUSTAKAAN PROYEK">PROJECT LIBRARY</p>
+    <h1 class="page-title" data-en="Add-ons" data-id="Add-on">Add-ons</h1>
+    <p class="page-intro" data-en="Browse projects created for Minecraft Bedrock Edition." data-id="Jelajahi proyek yang dibuat untuk Minecraft Bedrock Edition.">Browse projects created for Minecraft Bedrock Edition.</p>
+    <section class="addon-catalogue" aria-label="Add-on catalogue">
+      <form class="addon-search" id="addon-search-form" role="search">
+        <label class="sr-only" for="addon-search-input" data-en="Search add-ons" data-id="Cari add-on">Search add-ons</label>
+        <input id="addon-search-input" type="search" autocomplete="off" placeholder="Search add-ons…" data-placeholder-en="Search add-ons…" data-placeholder-id="Cari add-on…">
+        <button class="search-submit" type="submit" aria-label="Search" data-aria-en="Search" data-aria-id="Cari">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+      </form>
+      <div class="catalogue-toolbar">
+        <button class="filter-trigger" id="addon-filter-open" type="button" aria-haspopup="dialog" aria-controls="addon-filter-dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10m-7 5h4"></path><circle cx="8" cy="7" r="1.5"></circle><circle cx="15" cy="12" r="1.5"></circle><circle cx="11" cy="17" r="1.5"></circle></svg>
+          <span id="filter-button-label" data-en="Filter" data-id="Filter">Filter</span>
+          <span class="filter-count" id="active-filter-count" hidden></span>
+        </button>
+        <p class="results-count" id="addon-results-count" aria-live="polite"></p>
+      </div>
+      <dialog class="filter-dialog" id="addon-filter-dialog" aria-labelledby="filter-dialog-title">
+        <div class="filter-dialog-inner">
+          <div class="filter-dialog-header">
+            <h2 id="filter-dialog-title" data-en="Filter add-ons" data-id="Filter add-on">Filter add-ons</h2>
+            <button class="icon-button" id="filter-dialog-close" type="button" aria-label="Close" data-aria-en="Close" data-aria-id="Tutup">×</button>
+          </div>
+          <section class="filter-group" aria-labelledby="category-filter-title">
+            <h3 id="category-filter-title" data-en="Categories" data-id="Kategori">Categories</h3>
+            <div class="category-options" id="category-filter-options"></div>
+          </section>
+          <section class="filter-group" aria-labelledby="tag-filter-title">
+            <h3 id="tag-filter-title" data-en="Tags" data-id="Tag">Tags</h3>
+            <div class="tag-options" id="tag-filter-options"></div>
+          </section>
+          <div class="filter-dialog-actions">
+            <button class="filter-clear" id="filter-clear-all" type="button" data-en="Clear search & filters" data-id="Hapus pencarian & filter">Clear search &amp; filters</button>
+            <button class="filter-apply" id="filter-apply" type="button" data-en="Apply filters" data-id="Terapkan filter">Apply filters</button>
+          </div>
+        </div>
+      </dialog>
+      <div class="addon-grid" id="addon-grid" aria-live="polite" aria-busy="false"><p class="empty-state">Loading add-ons…</p></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand small" href="index.html" aria-label="Terra Dyzz home"><img class="brand-logo" src="assets/terra-dyzz-logo.png" alt="Terra Dyzz logo"><span>TERRA DYZZ</span></a>
+    <span>© <span id="year"></span> Terra Dyzz</span>
+    <span data-en="Made for Minecraft Bedrock projects." data-id="Dibuat untuk proyek Minecraft Bedrock.">Made for Minecraft Bedrock projects.</span>
+  </footer>
+</body>
+</html>
