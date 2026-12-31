@@ -4,7 +4,7 @@ export default [
     name: "BoBoiBoy Galaxy",
     category: ["Characters", "Abilities & Skills"],
     tags: ["Elemental", "Combat"],
-    status: "In Development",
+    status: "Released",
     cover: "assets/images/addons/boboiboy-galaxy.png",
     description: {
       en: "An unofficial fan-made Minecraft Bedrock add-on inspired by BoBoiBoy Galaxy.",
