@@ -29,15 +29,12 @@ Skills
    - Both chakrams are thrown at once
    - Chakrams will return after bouncing or the distance is too far
    - Chakram Dash skill distance reduced
-• BoBoiBoy Nova – Nova Chakrams (reworked)
-   - Chakrams can bounce and return
-   - Chakrams can target entities
 • BoBoiBoy Leaf – Leaf Shuriken (reworked)
    - Now three shuriken are thrown at once
 • BoBoiBoy Tempest – Tempest Axe Slash
 • BoBoiBoy Tempest – Vortex Spiral (reworked)
    - Now the skill can glide into the air
-• BoBoiBoy Nova – Nova Chakram (reworked)
+• BoBoiBoy Nova – Nova Chakrams (reworked)
    - Now chakrams can target and bounce
    - Chakram will return after bouncing or the distance is too fars
 • BoBoiBoy Blizzard – Blizzooka (reworked)
