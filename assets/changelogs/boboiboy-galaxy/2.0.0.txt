@@ -12,7 +12,7 @@ Skills
 System
 • Initiation of energy when first entering the world
 • Energy Bar Interface
-• Block destruction from BoBoiBoy's light skill
+• Block destruction from BoBoiBoy Light's skill
 === Changed ===
 Skills
 • BoBoiBoy Cyclone – Cyclone Drill (reworked)
@@ -68,6 +68,9 @@ Skills
 • Gopal – Molecule Transformation (rework)
    - Repair of molecular blocks that do not return to their original blocks
    - Glitch texture on elemental debris block
+• Ying – Speed Manipulation
+   - Now projectiles hit by skills can have an effect
+   - When using the SlowMo Speed skill, the projectile can return to its original speed when the skill is cancelled
 System
 • Energy system
 • Energy cheat inconsistency
